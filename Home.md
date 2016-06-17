@@ -12,4 +12,6 @@ Welcome to the Weekly-Challenge-1---Exploring-Immigration-data wiki!
 
     immigration_data_raw = pd.read_csv("H-2-certification-decisions.csv", low_memory = False)
     # Low_memory: Tip received from nickdudaev, Thanks Nick!
+    immigration_data.head(10)
+
 
